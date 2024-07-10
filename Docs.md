@@ -217,14 +217,10 @@ Variants determine how keyword arguments (kwargs) are treated. If a variant is g
 #### Example
 
 ```python
-object_tree.set_parameters(
-    cost_center_BUTTON=['100', '200', '300'],
-    posting_date_TEXT=(7, 2024),
-    layout_TEXT='/EOIN',
-    more_settings_MORE={
-        'maximum_no_of_hits_TEXT': '999999',
-        'output_in_alv_grid_FLAG': True
-    }
+object_tree.set_parameters(cost_center_BUTTON=['100', '200', '300'],
+                           posting_date_TEXT=(7, 2024),
+                           layout_TEXT='/EOIN',
+                           more_settings_MORE={'maximum_no_of_hits_TEXT': '999999','output_in_alv_grid_FLAG': True})
 ```
 ![Example](https://github.com/eoinomahon/PySAPRPA/raw/main/examples/sap_auto_example.png)
 ---
