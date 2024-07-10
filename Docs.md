@@ -226,7 +226,7 @@ Variants determine how keyword arguments (kwargs) are treated. If a variant is g
 #### Example
 
 ```python
-obj.set_parameters(
+object_tree.set_parameters(
     cost_center_BUTTON=['100', '200', '300'],
     posting_date_TEXT=(7, 2024),
     layout_TEXT='/EOIN',
