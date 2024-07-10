@@ -234,8 +234,7 @@ obj.set_parameters(
         'maximum_no_of_hits_TEXT': '999999',
         'output_in_alv_grid_FLAG': True
     }
-)
-# PICTURE OF RESULT IN docs
+![Example](https://github.com/eoinomahon/PySAPRPA/raw/main/examples/sap_auto_example.png)
 ```
 ---
 
