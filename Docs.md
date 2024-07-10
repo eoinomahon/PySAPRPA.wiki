@@ -1,3 +1,24 @@
+## `connect_SAP()`
+
+Connect to the SAP system and return the session object necessary for interaction.
+
+#### Returns
+
+- `session`: object
+  - The session object necessary to interact with SAP.
+
+#### Description
+
+This function establishes a connection to the SAP system using the SAP GUI scripting engine. It retrieves the session object, which is essential for further interactions with SAP.
+
+#### Example
+
+```python
+session = connect_SAP()
+# Use the session object to interact with SAP.
+```
+---
+
 ## `ObjectTree` Class
 
 ### `__init__(self, session: object = None, date_format: str = '%m/%d/%Y')`
