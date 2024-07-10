@@ -98,13 +98,11 @@ This method starts a new transaction in the SAP system using the specified T-cod
 
 ```python
 object_tree.start_transaction('MB51')
-# Now you are on the parameter screen for MB51
+# Tells SAP to go to parameter screen for MB51
 ```
 ---
 
 ### `end_transaction(self)`
-
-End the current transaction in the SAP system and return to the menu.
 
 #### Returns
 
@@ -113,17 +111,12 @@ End the current transaction in the SAP system and return to the menu.
 
 #### Description
 
-This method ends the current transaction in the SAP system and backs the user out to the menu.
-
-#### Notes
-
-- The method uses the `EndTransaction` method of the SAP session object to end the transaction. It then returns the updated instance of the class.
+Ends the current transaction, clears object_tree, sap_fields_dict, etc... and returns to the menu.
 
 #### Example
 
 ```python
 object_tree.end_transaction()
-# Now you are back on the menu
 ```
 ---
 ### `get_objects(self, window: int = 0) -> 'ObjectTree'`
