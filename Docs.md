@@ -142,9 +142,7 @@ Retrieve the object tree from the SAP system using the specified window number a
 
 #### Description
 
-This method retrieves the object tree from the SAP system using the specified window number. It then iterates through the object tree, extracting field properties and storing them in instance variables. The method also uses dictionaries to store repeat field labels, SAP fields, and virtual key mappings.
-
-The method is recursive, meaning it calls itself to parse nested object trees. It uses a separate method, `_get_field_properties`, to extract field properties from each object in the object tree. The method also uses separate methods to process different types of objects, such as text, button, select, and flag objects.
+This method retrieves the object tree from the SAP system using the specified window number. It then iterates through the object tree, extracting field labels and properties and storing them in instance variables.  More information on how the labels are named/accessible in the set_parameters() documentation 
 
 The method returns the updated instance of the class, which contains the parsed object tree and relevant field information.
 
