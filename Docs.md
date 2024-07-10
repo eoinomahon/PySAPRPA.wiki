@@ -143,7 +143,7 @@ The method returns the updated instance of the class, which contains the parsed 
 
 ```python
 object_tree.get_objects()
-# Parsed and named SAP objects. Stored objects in sap_fields_dict
+# Parsed and named SAP objects. Stored labels and object ids (where objects are) in sap_fields_dict
 ```
 ---
 ### `set_parameters(self, variant: str = '', **kwargs) -> 'ObjectTree'`
@@ -280,5 +280,5 @@ Export data from the SAP system using the specified export method and save it to
 
 ```python
 object_tree.export(how='spreadsheet', directory='/fake/path', file_name='EXAMPLE.XLSX')
-# Now you are back on the menu
+# Parsed and named SAP objects. Stored labels and object ids (where objects are) in sap_fields_dict
 ```
