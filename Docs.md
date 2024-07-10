@@ -234,8 +234,8 @@ obj.set_parameters(
         'maximum_no_of_hits_TEXT': '999999',
         'output_in_alv_grid_FLAG': True
     }
-![Example](https://github.com/eoinomahon/PySAPRPA/raw/main/examples/sap_auto_example.png)
 ```
+![Example](https://github.com/eoinomahon/PySAPRPA/raw/main/examples/sap_auto_example.png)
 ---
 
 ### `execute(self, vkey: Union[int, str] = '') -> 'ObjectTree'`
